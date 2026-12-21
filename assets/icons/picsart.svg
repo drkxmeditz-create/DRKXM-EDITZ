@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="pa-gold" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#996515"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="56%" stop-color="#F5DE9A"/>
+      <stop offset="100%" stop-color="#996515"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" stroke="url(#pa-gold)" stroke-opacity="0.4" stroke-width="1.5" fill="#0B0B0B"/>
+  <!-- Stylized geometric P ring mark evoking PicsArt -->
+  <path d="M24 47 L24 27.5 C24 20.6 29.6 15 36.5 15 C43.4 15 49 20.6 49 27.5 C49 34.4 43.4 40 36.5 40 C33.5 40 30.8 39 28.7 37.2" stroke="url(#pa-gold)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36.5" cy="27.5" r="5" stroke="#F5DE9A" stroke-opacity="0.7" stroke-width="1.5"/>
+  <!-- Tiny precision sparkle accent -->
+  <path d="M20 14 L21.2 17.8 L25 19 L21.2 20.2 L20 24 L18.8 20.2 L15 19 L18.8 17.8 Z" fill="#F5DE9A" opacity="0.88"/>
+</svg>

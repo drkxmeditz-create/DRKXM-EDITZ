@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="cc-gold" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#996515"/>
+      <stop offset="42%" stop-color="#D4AF37"/>
+      <stop offset="56%" stop-color="#F5DE9A"/>
+      <stop offset="100%" stop-color="#996515"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" stroke="url(#cc-gold)" stroke-opacity="0.4" stroke-width="1.5" fill="#0B0B0B"/>
+  <!-- Stylized CapCut-inspired dual intersecting ribbon blades -->
+  <path d="M16 20 L30 20 L48 39 L48 44 L36 44 L16 22 Z" fill="url(#cc-gold)" opacity="0.22"/>
+  <path d="M15 19.5 C15 17.5 16.6 16 18.5 16 L24.5 16 L49 41.5 C49 43.4 47.4 45 45.5 45 L39.5 45 L15 19.5 Z" fill="url(#cc-gold)"/>
+  <path d="M15 44.5 C15 46.5 16.6 48 18.5 48 L24.5 48 L49 22.5 C49 20.6 47.4 19 45.5 19 L39.5 19 L15 44.5 Z" fill="url(#cc-gold)" opacity="0.88"/>
+  <path d="M15 24 L27 32 L15 40" stroke="#F5DE9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <line x1="12" y1="32" x2="52" y2="32" stroke="#000000" stroke-width="1.8" opacity="0.55"/>
+</svg>
